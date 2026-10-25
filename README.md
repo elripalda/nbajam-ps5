@@ -2,6 +2,8 @@
 
 **NBA Jam: On Fire Edition (Xbox 360) running natively on a jailbroken PS5.** The game is statically recompiled with [ReXGlue](https://github.com/rexglue/rexglue-sdk) and runs on its runtime's PS5 platform layer, with a hub made for the DualSense.
 
+[![Get it on RecompStore](https://recompstore.com/assets/press/badge-dark.svg)](https://recompstore.com/game/PPSA91010)
+
 ## What's in it
 - Up to 4K, with sharpening (AMD CAS) and anti-aliasing settings
 - A hub made for the DualSense: start the game, pick a mod, change settings
@@ -13,7 +15,7 @@
 - Your **own** copy of NBA Jam: On Fire Edition for Xbox 360: its `default.xex` and `data` folder. No game files are included.
 
 ## Install
-**From Recomp Store:** install NBA Jam: On Fire Edition from [Recomp Store](https://recompstore.com), then copy your game's files into `/data/homebrew/PPSA91010/Assets/`.
+**From RecompStore:** install NBA Jam: On Fire Edition from [RecompStore](https://recompstore.com), then copy your game's files into `/data/homebrew/PPSA91010/Assets/`.
 
 **By hand:** download `PPSA91010.zip` from [Releases](https://github.com/elripalda/nbajam-ps5/releases), copy the `PPSA91010` folder to `/data/homebrew/` on your PS5, then copy your game's files into its `Assets` folder:
 
